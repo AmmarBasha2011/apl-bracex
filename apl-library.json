@@ -3,7 +3,7 @@
  "package": "bracex",
  "version": "1.0.0",
  "title": "مكتبة bracex للغة APL",
- "description": "مكتبة bracex للغة APL. كلمات عربية للغة APL تلف حزمة bracex.",
+ "description": "توسيع الأقواس بأسلوب bash بأسماء عربية: قراءة النصوص وتكرارها.",
  "entry": "bracex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
